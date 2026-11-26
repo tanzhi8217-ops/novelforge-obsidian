@@ -1,0 +1,10 @@
+{
+  "id": "novelforge",
+  "name": "NovelForge（网文工坊）",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "面向长篇网文连载作者的纯本地插件：上下文交接装配、动态状态账本、精准网文字数与去AI味成稿质检。",
+  "author": "NovelForge Community",
+  "authorUrl": "https://github.com/tanzhi8217-ops",
+  "isDesktopOnly": false
+}
